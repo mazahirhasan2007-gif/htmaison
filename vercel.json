@@ -1,0 +1,5 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "rewrites": [{ "source": "/admin", "destination": "/api/admin-page" }],
+  "functions": { "api/admin-page.js": { "includeFiles": "views/admin.html" } }
+}

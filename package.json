@@ -1,0 +1,9 @@
+{
+  "name": "ht-maison-store",
+  "version": "2.0.0",
+  "private": true,
+  "description": "HT Maison Parfums online store (Vercel + Postgres)",
+  "scripts": { "dev": "node dev.js" },
+  "dependencies": { "pg": "^8.13.0" },
+  "engines": { "node": "22.x" }
+}
